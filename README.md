@@ -20,9 +20,9 @@ A native Android application for learning Morse code through interactive exercis
 |:---:|:---:|
 | ![Decoding Level](screenshots/decoding-level.png) | ![Morse Code Overview](screenshots/morse-code-overview.png) |
 
-| Settings |
-|:---:|
-| ![Settings](screenshots/settings.png) |
+| Settings | |
+|:---:| :---:|
+| ![Settings](screenshots/settings.png) | |
 
 ---
 
