@@ -12,17 +12,13 @@ A native Android application for learning Morse code through interactive exercis
 
 <!-- Add your screenshots to a folder named screenshots in the repository. -->
 
-| Home Screen | Level Introduction |
-|:---:|:---:|
-| ![Home Screen](screenshots/home-screen.png) | ![Level Introduction](screenshots/level-introduction.png) |
+| Home Screen | Level Introduction | Decoding Level |
+|:---:|:---:|:---:|
+| ![Home Screen](screenshots/home-screen.png) | ![Level Introduction](screenshots/level-introduction.png) | ![Decoding Level](screenshots/decoding-level.png) |
 
-| Decoding Level | Morse Code Overview |
+| Morse Code Overview | Settings |
 |:---:|:---:|
-| ![Decoding Level](screenshots/decoding-level.png) | ![Morse Code Overview](screenshots/morse-code-overview.png) |
-
-| Settings | |
-|:---:| :---:|
-| ![Settings](screenshots/settings.png) | |
+| ![Morse Code Overview](screenshots/morse-code-overview.png) | ![Settings](screenshots/settings.png) |
 
 ---
 
